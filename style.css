@@ -97,3 +97,40 @@ color: rgba(255, 235, 205, 0.671);
     font-size: 18px;
     color: white;
 }
+.filling {
+    padding: 50px 0px 50px;
+}
+.filling-img {
+    width: 550px;
+    padding-right: 50px;
+}
+.filling-container {
+    display: flex;
+    align-items: center;
+}
+.filling-title {
+    color: rgb(113, 27, 12);
+}
+.filling-list {
+    margin-left: 50px;
+    list-style: disc;
+}
+.filling-img {
+    width: 550px;
+}
+.history {
+    padding: 50px 0px 50px;
+    background-color: rgb(255, 167, 123);
+}
+.history-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.history-title {
+    color: rgb(113, 27, 12);
+}
+.history-img {
+    width: 550px;
+    padding-left: 50px;
+}
